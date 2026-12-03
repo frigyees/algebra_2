@@ -133,7 +133,7 @@ for $g, h in G$, $v, w in V$ and $lambda, mu in R$. Thus a representation is a l
 
 #definition(status: "C", title: [Simple module])[
   An $R$-module $M$ is _simple_ if $M != 0$ and $M$ has no $R$-submodules other than $0$ and $M$.
-]
+] <def-simple>
 
 #definition(status: "S+", title: [Invariant subspace])[
   Let $rho: G -> GL(V)$ be a representation. If $rho(g) w in W$ for all $g in G$ and $w in W$ for a submodule $W$ of $V$, then $W$ is called _stable_ or a _$G$-invariant_ submodule (subspace). The representation is _irreducible_ if $V != 0$ and its only $G$-invariant submodules are $0$ and $V$.

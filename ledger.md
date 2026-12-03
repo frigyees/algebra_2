@@ -543,3 +543,42 @@ Dropped: the triangle sketch next to the S_3 example (p1).
 | Lem 31.11 (projection splitting) | A | | Used implicitly in the scans ("⇒ V = W ⊕ ker π'"). |
 | Proof 31.11 | A | | |
 | Proof 31.12 | S+ | 261123 p2 | π', π'(w) = w, V = W ⊕ ker π', the G-morphism computation and invariance of ker π' are in the scans. Added: existence of π (cited basis extension); im π' ⊆ W; the reindexing g = hg'. |
+
+## 22-261130
+
+Tablet screenshots. The scans write "single module" for "simple module" throughout. In the remark on M_n(D), "charterian ring" is read as division ring; the argument uses inverses. Dropped: the repeated definition of a simple module (first occurrence Def 31.8).
+
+| Block | Status | Scan | Note |
+|---|---|---|---|
+| Heading 32, 32.1–32.3 | A | | The scans' labels "Division ring / skew field" and "Matrix ring" are used for 32.1. |
+| Def 32.1 (division ring) | C | 261130 p1 | The scans: "R is not commutative"; false as a condition (fields are division rings), corrected to "need not be commutative". 1 ≠ 0 added (standard; excludes the zero ring). |
+| Prose (M_n(R), E_ij) | S | 261130 p1-2 | E_ij is defined in the scans only in the later remark. |
+| Ex 32.2 (column and row ideals) | S+ | 261130 p1 | Renamed I, J → C_j, C′_j. Verification added. |
+| Lem 32.3 (two-sided ideals of M_n(R)) | S | 261130 p1 | Stated without proof. |
+| Proof 32.3 | B | | |
+| Cor 32.4 (M_n(F), M_n(D) have only trivial two-sided ideals) | S | 261130 p1 | |
+| Proof 32.4 | S+ | 261130 p1 | The field case is in the scans. Added: ideals of a division ring. |
+| Def 32.5 (direct sum of submodules) | S+ | 261130 p1 | A "Recall" in the scans, for two submodules: N₁ ⊕ N₂ = N₁ + N₂ with N₁ ∩ N₂ = {0}. Added: families of submodules, used in the scans (⊕_{i∈I} M_i) without definition. |
+| Ex 32.7 (a field is simple) | S+ | 261130 p1 | "As a module over itself" and the reason added. |
+| Proof 32.8 (Schur) | C | 261130 p1 | The scans: "Ker(φ) ≤ M ⇒ Im(φ) = N; Ker(φ) ≤ N ⇒ Im(φ) = M". Corrected: ker φ ≠ M, hence 0; im φ ≠ 0, hence N. |
+| Rem 32.9 (M_n(D) not simple; C_j simple) | C | 261130 p2 | n ≥ 2 added: M₁(D) = D is simple. The argument (c_k⁻¹E_ik v = E_ij ∈ M, the E_ij generate C_j) is in the scans; how the E_ij generate is added. |
+| Lem 32.10 (simple M_n(D)-modules ≅ Dⁿ) | S | 261130 p2 | |
+| Proof 32.10 | C | 261130 p2 | M = M_n(D)v and Dⁿ = M_n(D)e₁ are in the scans. The scans then assert a unique isomorphism φ: M → Dⁿ with φ(v) = e₁ (marked "?" by the note-taker). False in general: for M = F², v = e₂, the M₂(F)-endomorphisms of F² are the scalars (Ex 32.13), and none maps e₂ to e₁. Replaced by: some C_j v ≠ 0, A ↦ Av is an isomorphism C_j → M by Schur, and C_j ≅ Dⁿ. |
+| Def 32.11 (endomorphism ring) | S+ | 261130 p2 | Ring operations added. |
+| Lem 32.12 (Schur II) | S | 261130 p2 | |
+| Proof 32.12 | S+ | 261130 p2 | Added: 1_M ≠ 0. |
+| Ex 32.13 (End_F(F), End_{M_n(F)}(Fⁿ)) | C | 261130 p2 | The scans write End_{M_n(F)}(F) for End_{M_n(F)}(Fⁿ). Added: M_n(F)-linear maps are F-linear; End_F(Fⁿ) = M_n(F); the computation of the commuting matrices; the link to Schur II. |
+| Prop 32.14 (End_Z(Q) ≅ Q) | S | 261130 p2-3 | A "Claim" in the scans. |
+| Proof 32.14 | C | 261130 p3 | The scans define φ(f) = φ(1); corrected to f(1). Added: surjectivity and multiplicativity of φ. |
+| Prop 32.15 (simple Z-modules are Z/pZ) | S+ | 261130 p3 | Two "Claims" and a conclusion in the scans, merged. The converse (Z/pZ is simple) is A. |
+| Proof 32.15 | S+ | 261130 p3 | φ: Z → M, surjectivity, ker φ ≠ 0, M ≅ Z/nZ, the two cases n = n₁n₂ coprime and n = p^k are in the scans. Added: why ker φ ≠ 0 (Z is not simple); n ≠ 1; existence of a coprime factorization; the submodule p^(k−1)Z/p^kZ (the scans: "Z/p^kZ ⊋ Z/pZ"); the converse. |
+| Ex 32.17 (M_n(F) semisimple) | S+ | 261130 p3 | n ≥ 2 added; directness and simplicity of C_j justified. |
+| Thm 32.18 (submodules are direct summands ⇔ finite sum of simples) | S | 261130 p3 | |
+| Proof of (2) ⇒ (1) | C | 261130 p3-4 | The scans start from a direct sum and take J = {i : W ∩ M_i = 0}, claiming W + ⊕_J M_i is direct. False: in M = F² = Fe₁ ⊕ Fe₂ with W the diagonal, J = {1, 2} but W ⊆ Fe₁ ⊕ Fe₂. Corrected: J maximal with the sum direct. The rest (M_i ⊆ W* for all i by simplicity, W* = M, W′ = ⊕_J M_i) is in the scans. The argument needs only M = Σ M_i, which matches statement (2). |
+| Rem 32.19 (submodules and quotients of semisimple modules) | C | 261130 p4 | M = W ⊕ W′ and M/W ≅ W′ are in the scans. The scans also claim W = ⊕_{M_i ⊆ W} M_i; false (the diagonal above). Replaced by applying the same argument to W′. Restricted to finitely many summands, the setting of "as before"; the statement holds in general but needs Zorn's lemma. |
+| Def 32.20 (maximal submodule) | C | 261130 p4 | Part of the lemma's proof in the scans. N ≠ M added; without it M would be maximal in itself. Maximal left ideal added (used in the scans). |
+| Prop 32.21 (proper submodules lie in maximal ones) | S | 261130 p4 | A "Claim" in the scans, with "(Zorn-lemma needed)". |
+| Proof 32.21 | B | | Zorn's lemma, as indicated in the scans. |
+| Lem 32.22 (modules with (1) contain a simple submodule) | S | 261130 p4 | |
+| Proof 32.22 | S+ | 261130 p4-5 | φ: R → Rv, ker φ in a maximal ideal, M_v maximal in Rv, V = M_v ⊕ M′, intersecting with Rv, M′ ∩ Rv ≅ Rv/M_v simple are in the scans. Added: why M_v is maximal (preimages under φ); the modular law; why Rv/M_v is simple. |
+| Proof of (1) ⇒ (2) | C | 261130 p5 | M₀ = sum of simple submodules, M = M₀ ⊕ W, W ≠ 0 contradicts the definition of M₀ are in the scans. Added: property (1) passes to W, needed to apply Lem 32.22. The scans conclude that M is the direct sum of all its distinct simple submodules, since distinct simple submodules intersect trivially; false (three distinct lines in F² intersect pairwise trivially, their sum is not direct). Replaced by finite generation: M is the sum of finitely many simple submodules. |
