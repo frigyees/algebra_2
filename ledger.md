@@ -582,3 +582,52 @@ Tablet screenshots. The scans write "single module" for "simple module" througho
 | Lem 32.22 (modules with (1) contain a simple submodule) | S | 261130 p4 | |
 | Proof 32.22 | S+ | 261130 p4-5 | φ: R → Rv, ker φ in a maximal ideal, M_v maximal in Rv, V = M_v ⊕ M′, intersecting with Rv, M′ ∩ Rv ≅ Rv/M_v simple are in the scans. Added: why M_v is maximal (preimages under φ); the modular law; why Rv/M_v is simple. |
 | Proof of (1) ⇒ (2) | C | 261130 p5 | M₀ = sum of simple submodules, M = M₀ ⊕ W, W ≠ 0 contradicts the definition of M₀ are in the scans. Added: property (1) passes to W, needed to apply Lem 32.22. The scans conclude that M is the direct sum of all its distinct simple submodules, since distinct simple submodules intersect trivially; false (three distinct lines in F² intersect pairwise trivially, their sum is not direct). Replaced by finite generation: M is the sum of finitely many simple submodules. |
+
+## 23-261204
+
+Translated from Hungarian (second note-taker). p1–p5 up to the proof of (1) ⇒ (2) of Thm 32.18 repeat the end of Maschke's proof (261123) and the material of 261130 (§32); dropped as duplicates, first occurrence kept. This second record confirms that the lecture itself contained the errors corrected in Proof of (2) ⇒ (1) of Thm 32.18 (J = {i : W ∩ M_i = 0}) and in Rem 32.19 (W = ⊕_{M_i ⊆ W} M_i): both note-takers have them. It also gives "every submodule is trivial" for simple modules without M ≠ 0, as corrected in Def 31.8.
+
+| Block | Status | Scan | Note |
+|---|---|---|---|
+| Heading 33 | A | | |
+| Prose (finite-dimensional algebras, _A A) | S | 261204 p5 | Reference to the recalled definition of an algebra added. |
+| Proof 33.2 | S+ | 261204 p6 | The scans: generators m_1, …, m_n, A′ = A^n semisimple, a surjective φ: A′ → M, then vertical dots. Added: (⇒); finiteness of the decomposition of _A A; M ≅ A′/ker φ semisimple by Rem 32.19. The scans silently assume M finitely generated; the general case (sum of simple submodules ⇒ direct sum, cited) is added. |
+| Proof 33.3 | C | 261204 p6 | The scans call φ: A → As an endomorphism; it is a morphism of A-modules. Otherwise as in the scans. |
+| Prop 33.4 (M ≅ ⊕ A_i^{n_i}) | C | 261204 p6 | The scans: arbitrary A-module M, and A_i "a collection of pairwise non-isomorphic simple submodules". Corrected: M finitely generated (otherwise exponents are infinite cardinals), and the A_i must represent every simple module. Stated without proof. |
+| Proof 33.4 | B | | Uniqueness via Jordan–Hölder. |
+| Thm 33.7 (Jordan–Hölder) | S | 261204 p6 | Stated without proof (cited). The hypothesis "finitely generated" is not needed, and does not guarantee that a composition series exists (ℤ). |
+| Thm 33.9 (Frobenius) | S | 261204 p7 | Stated without proof (cited). Finite dimension is assumed by the standing convention (ℝ(x) is an infinite-dimensional division algebra over ℝ). H, the quaternions, is not defined in the scans (I). |
+| Ex 33.10 (dim M_n(D)) | C | 261204 p7 | The scans: dimension n²; correct is n² dim_F D (n² only for D = F). |
+| Proof 33.12 | A | | The scans state the three properties only. The componentwise algebra structure on B_1 ⊕ B_2 is I. |
+| Proof 33.13 | S+ | 261204 p7 | φ(X) = X^T is in the scans. Added: the entrywise verification. |
+| Proof 33.14 | S+ | 261204 p7 | Added: ρ_a is B-linear; injectivity. |
+| Proof 33.15 | S+ | 261204 p7 | The scans' matrix A = (a_ij) renamed Φ (A is the algebra). Added: additivity, multiplicativity, that the maps are inverse. "Simplicity is not used" is A. |
+| Lem 33.16 (End of a direct sum) | C | 261204 p7 | The scans: End(U_1 ⊕ U_2) = End(U_1) ⊕ End(U_2) whenever U_1 ∩ U_2 = 0. False: U_1 = Fe_1, U_2 = Fe_2 in F² over F give M_2(F) (dimension 4) against F ⊕ F (dimension 2). Corrected: Hom(U_1, U_2) = Hom(U_2, U_1) = 0, which holds in the application by Schur's lemma. Stated without proof. |
+| Proof 33.16 | B | | |
+| Proof 33.17 | S+ | 261204 p8 | Added: f monic; F·1 commutes with a, so f(a) = (a − λ)g(a). |
+| Lem 33.18 (End_A(S) ≅ F) | S | 261204 p8 | Stated without proof. |
+| Proof 33.18 | B | | |
+| Proof of (⇒) in Thm 33.19 | S+ | 261204 p8 | The chain A^op ≅ End_A(A) ≅ ⊕ End_A(U_i) ≅ ⊕ M_{n_i}(End(A_i)) and A ≅ (A^op)^op ≅ ⊕ M_{n_i}(End(A_i)^op) is in the scans. Added: Hom_A(U_i, U_j) = 0 for i ≠ j (needed for Lem 33.16); why End(A_i)^op is a division algebra. |
+| Proof of (⇐) in Thm 33.19 | B | | Not in the scans. |
+| Proof 33.20 | A | | |
+
+## 24-261207
+
+| Block | Status | Scan | Note |
+|---|---|---|---|
+| Heading 34 | A | | |
+| Rem 34.2 (Ann(N) two-sided ideal) | S | 261207 p1 | The verification (in `#extra`) is A. |
+| Def 34.3 (torsion) | S | 261207 p1 | "Torsion-free" is used in the structure theorem without definition (I); defined here. |
+| Rem 34.4 (Tor(M) is a submodule) | C | 261207 p1 | The scans state it for arbitrary R. False: in M = R = ℤ/6ℤ, 2 and 3 are torsion (3·2 = 2·3 = 0), 2 + 3 = 5 is a unit and not torsion. Corrected: R a commutative integral domain. |
+| Proof 34.4 | C | 261207 p1 | The domain case rs(x + y) = 0 is in the scans. The scans then treat "R not an integral domain" by showing closure under multiplication, which does not give closure under addition; the scalar step uses commutativity (r(tx) = t(rx)). Kept for the domain case; rs ≠ 0 and 0 ∈ Tor(M) added. |
+| Proof 34.5 | S+ | 261207 p1 | Induction, the case n = 1, π_k, ker π_k free with n − 1 generators, N ≅ ker π̃_k ⊕ R′ are in the scans. The scans assert the splitting N ≅ ker π̃_k ⊕ R′ without reason; the complement Ry is constructed. Case n = 0 added. |
+| Thm 34.6 (stacked bases) | S | 261207 p1 | a_i ≠ 0 and m ≤ n made explicit. |
+| Proof 34.6 | C | 261207 p1-2 | S, the maximal (a_ψ), both claims, w_1 with ψ(w_1) = 1, the decompositions, the induction and a_1 ∣ a_2 are in the scans. The scans state claim (2) as N = Ra_1w_1 ⊕ ker ψ; corrected to N ∩ ker ψ, as the scans use afterwards. Added: the case N = 0; why S has a maximal element (in `#extra`); φ(N) = (a_1) by maximality before concluding a_1 ∣ a_2; the reference to the invariance of rank. |
+| Thm 34.7 (quotient of direct sums) | S | 261207 p2 | Stated without proof. |
+| Proof 34.7 | A | | |
+| Thm 34.9 (structure theorem) | S | 261207 p2 | Stated without proof. The scans write R/a_i for R/(a_i). |
+| Proof 34.9 | B | | |
+| Cor 34.10 (finitely generated abelian groups) | C | 261207 p2 | The scans: "finite abelian group", with ℤ^r; for finite G, r = 0. The proof in the scans uses "G is a finitely generated ℤ-module", so corrected to finitely generated. The divisibility condition is partly illegible; written n_i ∣ n_{i+1} as in Thm 34.9. Uniqueness is claimed in the scans but does not follow from Thm 34.9 (cited). |
+| Proof 34.10 | S+ | 261207 p2 | Added: nonzero non-units of ℤ. |
+| Cor 34.11 (Jordan normal form) | C | 261207 p2 | The scans give a setting (F, R = F[x], V, T) but no statement; formulated from the conclusion of the computation. The scans' matrix A_λ written J_λ. |
+| Proof 34.11 | C | 261207 p2 | The scans: "the only prime ideals of F[x] are (x − λ)"; (0) is also prime, corrected to nonzero prime ideals. The scans pass from Thm 34.9 to V = ⊕ F[x]/(x − λ)^p; this needs the Chinese remainder theorem, supplied. The scans mix the exponents p and n and write (x̄ − A)^{n−1} for (x̄ − λ)^{p−1}. "V has rank 0" kept, read as r = 0 in Thm 34.9; the module structure f(x)v = f(T)v and the torsion argument (in `#extra`) are A. |

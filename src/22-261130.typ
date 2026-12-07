@@ -84,7 +84,7 @@ Let $R$ be a ring with $1$. $M_n (R)$ denotes the ring of $n times n$ matrices o
   Let $D$ be a division ring and $n >= 2$. Then $M_n (D)$, as a left module over itself, is not simple: $C_j$ (@ex-column-ideal) is a left submodule of $M_n (D)$ different from $0$ and $M_n (D)$. Moreover $C_j$ is a simple $M_n (D)$-module. Let $M$ be a nonzero submodule of $C_j$ and $v in M$, $v != 0$. Then $v = sum_(i = 1)^n c_i E_(i j)$ with $c_k != 0$ for some $k$, and for every $i$,
   $ (c_k^(-1) E_(i k)) v = c_k^(-1) c_k E_(i j) = E_(i j) in M. $
   Every $A in C_j$ is $A = sum_i a_i E_(i j) = sum_i (a_i E_(i i)) E_(i j)$, so the $E_(i j)$ generate $C_j$, and $M = C_j$.
-]
+] <rem-column-simple>
 
 #lemma(status: "S")[
   Let $D$ be a division ring. Every simple $M_n (D)$-module is isomorphic to $D^n$, the column vectors with the action by matrix multiplication.
@@ -139,7 +139,7 @@ Let $R$ be a ring with $1$. $M_n (R)$ denotes the ring of $n times n$ matrices o
 
 #definition(status: "S", title: [Semisimple module])[
   An $R$-module $M$ is _semisimple_ if it is the direct sum of a family of simple submodules.
-]
+] <def-semisimple>
 
 #example(status: "S+")[
   Let $FF$ be a field and $n >= 2$. $M_n (FF)$, as a left module over itself, is not simple, since $C_j$ is a submodule different from $0$ and $M_n (FF)$. But $M_n (FF) = plus.big_(j = 1)^n C_j$, since every matrix is uniquely the sum of its columns, and each $C_j$ is simple by the remark above. So $M_n (FF)$ is a semisimple module.
@@ -162,7 +162,7 @@ Let $R$ be a ring with $1$. $M_n (R)$ denotes the ring of $n times n$ matrices o
   Let $M = plus.big_(i in I) M_i$ with $I$ finite and $M_i$ simple. Then every submodule and every quotient module of $M$ is semisimple. Let $W$ be a submodule of $M$. As in the proof above, $M = W plus.o W'$ with $W' = plus.big_(i in J) M_i$ semisimple, and by @thm-third-iso
   $ M slash W = (W + W') slash W tilde.equiv W' slash (W inter W') = W'. $
   So $M slash W$ is semisimple. Applying this to the submodule $W'$ in place of $W$, $M slash W'$ is semisimple, and $W tilde.equiv M slash W'$ in the same way. So $W$ is semisimple.
-]
+] <rem-semisimple-sub-quot>
 
 // [p4]
 #definition(status: "C", title: [Maximal submodule])[

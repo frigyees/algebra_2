@@ -33,7 +33,7 @@
   Throughout, $R$ is a ring with identity $1_R$. A _left $R$-module_ is an abelian group $(M, +)$ together with a map $R times M -> M$, $(lambda, x) mapsto lambda x$, such that for all $lambda, mu in R$ and $x, y in M$:
   $ lambda (x + y) = lambda x + lambda y, quad (lambda + mu) x = lambda x + mu x, quad (lambda mu) x = lambda (mu x), quad 1_R x = x. $
   We say _$R$-module_ for left $R$-module. If $R$ is commutative, an _$R$-algebra_ is an $R$-module $A$ with a multiplication making $A$ a ring such that $lambda (x y) = (lambda x) y = x (lambda y)$ for all $lambda in R$ and $x, y in A$. Elementary consequences are $0_R x = 0_M$, $lambda 0_M = 0_M$ and $(-lambda) x = -(lambda x)$.
-]
+] <rem-recall-algebra>
 
 #definition(status: "S", title: [Submodule])[
   Let $M$ be an $R$-module. A _submodule_ $N$ of $M$ is a subgroup of $M$ such that $lambda x in N$ for all $x in N$ and $lambda in R$.

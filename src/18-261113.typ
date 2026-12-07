@@ -162,7 +162,7 @@ Throughout this section $R$ is a commutative ring with identity. The aim is to t
 
 #remark(status: "A", cited: true)[
   If $R$ is commutative and nonzero, any two bases of a free $R$-module have the same cardinality, so the rank is well defined.
-]
+] <rem-rank>
 
 #example(status: "S+")[
   The module $attach(R, tl: R)$ is free with basis ${1_R}$: every $r in R$ is $r 1_R$, and $r 1_R = 0$ implies $r = 0$.
