@@ -22,3 +22,6 @@
 #include "src/19-261116.typ"
 #include "src/20-261120.typ"
 #include "src/21-261123.typ"
+#include "src/22-261130.typ"
+#include "src/23-261204.typ"
+#include "src/24-261207.typ"
